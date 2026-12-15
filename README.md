@@ -1,6 +1,6 @@
 # About Javidan Apps
 
-Javidan is an independent software development studio based in Bad Camberg, Germany, dedicated to building clean, reliable, and practical desktop and mobile utility applications.
+Javidan is an independent software development studio based in Germany, dedicated to building clean, reliable, and practical desktop and mobile utility applications.
 
 Founded by Shahriyar Safavi, a software engineer with over 10 years of experience in application development, Javidan focuses on creating lightweight, user-friendly tools designed to simplify everyday tasks and boost productivity—ranging from Windows data-visualization software like BlinkChart to practical mobile health and lifestyle applications.
 
