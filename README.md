@@ -11,6 +11,6 @@ In accordance with German legal requirements (§ 5 DDG) and developer transparen
 
 Business Name: Javidan  
 Owner / Managing Director: Shahriyar Safavi  
-Address: Albert-Schweitzer-Str. 2B, 65520 Bad Camberg, Germany  
+Address: 65520 Bad Camberg, Germany  
 Email: Javidan.Info2025@gmail.com  
 Blog / Website: [javidansys.wordpress.com](https://javidansys.wordpress.com/)
